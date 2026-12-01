@@ -1,7 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
 <suite name="All Test Suite">
-    <test verbose="2" preserve-order="true" name="C:/Users/cfern/IdeaProjects/untitled">
-        <classes/>
+    <test verbose="2" preserve-order="true" name="Tubi Web Tests">
+        <classes>
+            <class name="HomePageTest"/>
+            <class name="LoginTest"/>
+            <class name="RegistrationTest"/>
+            <class name="CategoryTest"/>
+            <class name="MovieDetailsTest"/>
+            <class name="FooterTest"/>
+            <class name="BrowserNavigationTest"/>
+            <class name="IntegrationTest"/>
+        </classes>
     </test>
 </suite>
