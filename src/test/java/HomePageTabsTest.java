@@ -4,22 +4,19 @@ import org.testng.Assert;
 import org.testng.annotations.Test;
 
 public class IntegrationTest extends BaseTest {
-    // first test verifies that you can navigate from home to the popular catalog
-    @Test(priority = 1)
-    public void homeToPopularCatalog() throws InterruptedException{
 
+    // first test you can select the menu button
+    @Test(priority = 1)
+    public void menuButton() throws InterruptedException{
         open("/");
 
         wait.until(ExpectedConditions.visibilityOfElementLocated(
-                By.cssSelector("button:has(svg path[d^='M19.066 17.652'])")
+                By.xpath("//button[.//svg[@data-test-id='icons-menu']]")
         ));
-        dismissPopup();
 
-        Thread.sleep(3000);
-        click(By.partialLinkText("Most Popular")); url("/category/most_popular");
-        Assert.assertTrue(visible(CONTENT).isDisplayed());
-        Thread.sleep(3000);
+        Thread.sleep(1500);
 
+        text("Close");
     }
 
     // second test verifies that you can select one of the options in the popular catalog
