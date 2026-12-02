@@ -15,18 +15,26 @@ public class BrowserNavigationTest extends BaseTest {
         ));
         dismissPopup();
 
-        Thread.sleep(10000);
+        Thread.sleep(1500);
         click(By.linkText("Sign In"));
 
         Thread.sleep(1500);
         url("/login");
     }
 
-    // second test checks the signup
+
+    // second test checks the registration button
     @Test(priority = 2)
-    public void homeToRegister() {
-        open("/"); click(By.linkText("Register")); url("/signup");
+    public void homeToRegister() throws InterruptedException{
+        open("/");
+        Thread.sleep(1500);
+
+        click(By.linkText("Register"));
+        Thread.sleep(1500);
+
+        url("/signup");
     }
+
 
     // third test checks the backwards navigation button
     @Test(priority = 3)
@@ -44,6 +52,7 @@ public class BrowserNavigationTest extends BaseTest {
         url("/login");
         text("Welcome Back");
     }
+
 
     // fourth test checks the forward navigation button
     @Test(priority = 4)
@@ -65,6 +74,7 @@ public class BrowserNavigationTest extends BaseTest {
 
         url("/signup");
     }
+
 
     // fifth test checks the refresh page button
     @Test(priority = 5)

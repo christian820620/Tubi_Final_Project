@@ -7,7 +7,8 @@ public class FooterTest extends BaseTest {
     // first test verifies if the Help Center link works
     @Test(priority = 1)
     public void helpCenter() throws InterruptedException{
-        open("/");link("Help Center");
+        open("/");
+        link("Help Center");
         Thread.sleep(500);
     }
 

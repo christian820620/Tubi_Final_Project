@@ -10,7 +10,7 @@
             <class name="MovieDetailsTest"/>
             <class name="FooterTest"/>
             <class name="BrowserNavigationTest"/>
-            <class name="IntegrationTest"/>
+            <class name="HomePageTabsTest"/>
         </classes>
     </test>
 </suite>

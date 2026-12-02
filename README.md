@@ -34,7 +34,7 @@ The project contains 8 test classes, each with 5 test methods, for a total of 40
 | MovieDetailsTest | Movie information and controls |
 | FooterTest | Footer links and resources |
 | BrowserNavigationTest | Browser navigation |
-| IntegrationTest | Multiple features working together |
+| HomePageTabsTest | Multiple features working together |
 
 The BaseTest class contains shared browser setup, cleanup, and reusable testing methods.
 

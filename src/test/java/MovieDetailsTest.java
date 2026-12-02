@@ -14,6 +14,7 @@ public class MovieDetailsTest extends BaseTest {
         Assert.assertTrue(visible(By.tagName("h1")).getText().toLowerCase().contains("spider-man: homecoming"));
     }
 
+
     @Test(priority = 2)
     public void releaseYear() throws InterruptedException{
         movie();
@@ -21,6 +22,7 @@ public class MovieDetailsTest extends BaseTest {
 
         text("2017");
     }
+
 
     @Test(priority = 3)
     public void ageRating() throws InterruptedException{
@@ -30,6 +32,7 @@ public class MovieDetailsTest extends BaseTest {
         text("PG-13");
     }
 
+
     @Test(priority = 4)
     public void genre() throws InterruptedException{
         movie();
@@ -37,11 +40,13 @@ public class MovieDetailsTest extends BaseTest {
         text("Sci-Fi");
     }
 
+
     @Test(priority = 5)
     public void remindMe() throws InterruptedException{
         movie();
         Thread.sleep(1000);
         Assert.assertTrue(visible(By.cssSelector("button:has(svg[data-test-id='icons-bell-notification'])")).isDisplayed());
     }
+
 
 }
